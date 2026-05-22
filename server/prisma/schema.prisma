@@ -20,6 +20,7 @@ model Student {
   email String @unique
   password String
   profileImage String?
+  lastLoginAt DateTime?
   accounts Account[]
   incomes Income[]
   expenses Expense[]
