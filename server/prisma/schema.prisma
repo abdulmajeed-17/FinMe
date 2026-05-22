@@ -33,6 +33,7 @@ model Account {
   accountNumber String
   accountName String
   accountBalance Float
+  currency String
   cardExpiryDate DateTime
   expenses Expense[]
 }
